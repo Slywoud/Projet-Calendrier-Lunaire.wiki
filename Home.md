@@ -12,6 +12,10 @@ Ici écrire.
 
 Ici écrire.
 
+## Analyse et choix
+
+Ici écrire.
+
 ## Contrainte utilisateur
 
 Ici écrire.
