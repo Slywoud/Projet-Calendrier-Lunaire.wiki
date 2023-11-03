@@ -12,11 +12,11 @@ Ici écrire.
 
 Ici écrire.
 
-## Solution adopté
+## Solutions adoptées
 
 Ici dire pourquoi pas les autres solutions, donc analyse et explication des choix
 
-## Contrainte utilisateur
+## Contraintes utilisateur
 
 Ici écrire.
 
