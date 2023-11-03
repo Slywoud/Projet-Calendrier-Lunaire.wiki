@@ -16,7 +16,7 @@ Ici écrire.
 
 Ici dire pourquoi pas les autres solutions, donc analyse et explication des choix
 
-## Contraintes utilisateur
+## Contraintes utilisateurs
 
 Ici écrire.
 
