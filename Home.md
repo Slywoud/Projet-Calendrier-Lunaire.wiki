@@ -4,6 +4,14 @@
 
 Le but de ce projet est de développer une application capable d'identifier automatiquement le jour du calendrier lunaire en se basant sur une photo de la lune. L'application doit être capable de reconnaître la phase lunaire en analysant la forme et l'apparence de la lune dans la photo afin de nous donner un jour précis du calendrier lunaire.
 
+## Limites
+
+Ici écrire.
+
+## Solutions existantes
+
+Ici écrire.
+
 ## Contrainte utilisateur
 
 Ici écrire.
@@ -24,11 +32,4 @@ Identifiez les ressources humaines, matérielles et financières nécessaires au
 
 Fournissez des références à d'autres documents pertinents, tels que des contrats, des spécifications techniques, etc.
 
-## Limites
-
-Ici écrire.
-
-## Solutions existantes
-
-Ici écrire.
 
