@@ -1,12 +1,8 @@
 # Cahier des Charges du Projet Calendrier Lunaire
 
-## Objectif
+## Descrition
 
-Définissez ici l'objectif principal du projet.
-
-## Contexte
-
-Expliquez la raison pour laquelle ce projet est nécessaire et comment il s'inscrit dans la stratégie globale de l'entreprise/organisation.
+Le but de ce projet est de développer une application capable d'identifier automatiquement le jour du calendrier lunaire en se basant sur une photo de la lune. L'application doit être capable de reconnaître la phase lunaire en analysant la forme et l'apparence de la lune dans la photo afin de nous donner un jour précis du calendrier lunaire.
 
 ## Contrainte utilisateur
 
