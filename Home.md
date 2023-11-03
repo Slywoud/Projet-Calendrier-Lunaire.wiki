@@ -6,7 +6,7 @@ Le but de ce projet est de développer une application capable d'identifier auto
 
 ## Limites
 
-Pour que notre projet soit efficace, on doit lui produire une photo avec la lune dessus, sans quoi, l'application ne pourra pas nous fournir une date dans le calendrier lunaire.
+Pour que notre projet soit efficace, on doit lui fournir une photo avec la lune dessus, sans quoi, l'application ne pourra pas nous fournir une date dans le calendrier lunaire.
 L'application ne pourra pas être 100% précice en raison de divers facteurs incontrolablest, comme la qualité de l'image ou l'angle de prise mais également la méteo.
 
 ## Solutions existantes
