@@ -23,7 +23,11 @@ L'application ne pourra pas être 100% précice en raison de divers facteurs inc
 
 ## Solutions adoptées
 
-Ici dire pourquoi pas les autres solutions, donc analyse et explication des choix
+- Depuis une interface, l'utilisateur doit pouvoir importer une image avec la lune.
+- Localiser la lune sur l'image. 
+- Comparer la forme de la lune avec les formes du calendrier lunaire. 
+- Emmetre un résulat concluant avec le plus de compatibilé. 
+- Donner le résultat à l'utilisateur.
 
 ## Contraintes utilisateurs
 
@@ -31,11 +35,7 @@ L'utilisateur doit fournir une photo à endroit spéficique (à définir) avec a
 
 ## Exigences Fonctionnelles
 
-- Depuis une interface, l'utilisateur doit pouvoir importer une image avec la lune.
-- Localiser la lune sur l'image. 
-- Comparer la forme de la lune avec les formes du calendrier lunaire. 
-- Emmetre un résulat concluant avec le plus de compatibilé. 
-- Donner le résultat à l'utilisateur.
+Identifier la phase lunaire de la lune sur l'image.
 
 ## Exigences Techniques
 
