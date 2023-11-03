@@ -1,11 +1,13 @@
 # Cahier des Charges du Projet Calendrier Lunaire
 
 ### Consignes : 
-Identifier le jour du calendrier lunaire sur base d'une photo avec la lune. 
 
-__MVP :__ Sur base d'une photo de paysage. 
+__Objectif :__ Identifier automatiquement le jour du calendrier lunaire sur base d'une photo de la lune. 
 
-__BONUS :__ Sur base d'une photo ou la lune est plus floue voir masqué en partie par un obstacle, etc...
+__MVP :__ Identifier le jour lunaire sur base d'une photo avec paysage et la lune non masquée par un objet (arbre ou nuage). 
+
+__Bonus :__ Robustesse aux éléments parasites (lampadaire, arbre) ou aux nuages.
+
 ## Descrition
 
 Le but de ce projet est de développer une application capable d'identifier automatiquement le jour du calendrier lunaire en se basant sur une photo de la lune. L'application doit être capable de reconnaître la phase lunaire en analysant la forme et l'apparence de la lune dans la photo afin de nous donner un jour précis du calendrier lunaire.
