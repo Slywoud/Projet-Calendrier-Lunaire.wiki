@@ -49,6 +49,8 @@ Nous devons nous former sur plusieurs points :
 - La computer vision. 
 - Le machine learning. 
 
+Nous avons également besoin d'un jeu de photos de lune avec la phase et le jour du calendrier correspondant et des photos random de lune afin d'entrainer notre model de machine learing.
+
 ## Références
 
 Aucune référence spécifique pour le moment.
