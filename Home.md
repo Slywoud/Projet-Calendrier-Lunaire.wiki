@@ -14,7 +14,7 @@ Ici écrire.
 
 ## Solution adopté
 
-Ici dire pourquoi pas les autres solution, donc analyse et explication des choix
+Ici dire pourquoi pas les autres solutions, donc analyse et explication des choix
 
 ## Contrainte utilisateur
 
