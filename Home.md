@@ -6,11 +6,12 @@ Le but de ce projet est de développer une application capable d'identifier auto
 
 ## Limites
 
-Ici écrire.
+Pour que notre projet soit efficace, on doit lui produire une photo avec la lune dessus, sans quoi, l'application ne pourra pas nous fournir une date dans le calendrier lunaire.
+L'application ne pourra pas être 100% précice en raison de divers facteurs incontrolablest, comme la qualité de l'image ou l'angle de prise mais également la méteo.
 
 ## Solutions existantes
 
-Ici écrire.
+(Je n'ai pas trouvé de solution existante en cherchant 5min... voir si l'un d'entre vous en trouve.)
 
 ## Solutions adoptées
 
@@ -18,22 +19,31 @@ Ici dire pourquoi pas les autres solutions, donc analyse et explication des choi
 
 ## Contraintes utilisateurs
 
-Ici écrire.
+L'utilisateur doit fournir une photo à endroit spéficique (à définir) avec au minimum la lune sur la photo. La photo ne doit pas être dans un format spécifique et en terme de point elle ne doit pas être trop lourde.
 
 ## Exigences Fonctionnelles
 
-Listez les fonctionnalités et les caractéristiques spécifiques du produit ou du système que le projet doit livrer.
+- Depuis une interface, l'utilisateur doit pouvoir importer une image avec la lune.
+- Localiser la lune sur l'image. 
+- Comparer la forme de la lune avec les formes du calendrier lunaire. 
+- Emmetre un résulat concluant avec le plus de compatibilé. 
+- Donner le résultat à l'utilisateur.
 
 ## Exigences Techniques
 
-Précisez les contraintes techniques, les normes, les technologies à utiliser, etc.
+- Utilisation d'un modèle d'apprentissage automatique pour l'analyse d'image.
+- Prise en charge des formats d'image courants.
+- Intégration de bases de données astronomiques pour la correspondance des phases lunaires.
 
 ## Ressources
 
-Identifiez les ressources humaines, matérielles et financières nécessaires au projet.
+Nous devons nous former sur plusieurs points : 
+- La computer vision. 
+- Le machine learning. 
 
 ## Références
 
+Aucune référence spécifique pour le moment.
 Fournissez des références à d'autres documents pertinents, tels que des contrats, des spécifications techniques, etc.
 
 
