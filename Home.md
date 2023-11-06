@@ -19,7 +19,7 @@ L'application ne pourra pas être 100% précice en raison de divers facteurs inc
 
 ## Solutions existantes
 
-(Je n'ai pas trouvé de solution existante en cherchant 5min... voir si l'un d'entre vous en trouve.)
+Nous n'avons pas trouver de solutions existantes sur notre projet. Les programmes s'en rapprochant le plus permettent de trouver à partir d'un jour donné la phase lunaire.   
 
 ## Solutions adoptées
 
