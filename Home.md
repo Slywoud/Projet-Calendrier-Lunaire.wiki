@@ -23,7 +23,7 @@ L'application ne pourra pas être 100% précice en raison de divers facteurs inc
 
 ## Solutions adoptées
 
-- Depuis une interface, l'utilisateur doit pouvoir importer une image avec la lune.
+- Depuis une interface, l'utilisateur importe une image avec la lune.
 - Localiser la lune sur l'image. 
 - Comparer la forme de la lune avec les formes du calendrier lunaire. 
 - Emmetre un résulat concluant avec le plus de compatibilé. 
