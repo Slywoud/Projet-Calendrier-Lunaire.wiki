@@ -26,7 +26,7 @@ Nous n'avons pas trouver de solutions existantes sur notre projet. Les programme
 - Depuis une interface, l'utilisateur importe une image avec la lune.
 - Localiser la lune sur l'image. 
 - Comparer la forme de la lune avec les formes du calendrier lunaire. 
-- Emmetre un résulat concluant avec le plus de compatibilé. 
+- Emmetre un résulat concluant comprenant la phase et son avancement. 
 - Donner le résultat à l'utilisateur.
 
 ## Contraintes utilisateurs
