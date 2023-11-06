@@ -21,7 +21,7 @@ L'application ne pourra pas être 100% précice en raison de divers facteurs inc
 
 Nous n'avons pas trouver de solutions existantes sur notre projet. Les programmes s'en rapprochant le plus permettent de trouver à partir d'un jour donné la phase lunaire.   
 
-## Solutions adoptées
+## Solutions pensées   
 
 - Depuis une interface, l'utilisateur importe une image avec la lune.
 - Localiser la lune sur l'image. 
